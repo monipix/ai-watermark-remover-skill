@@ -1,0 +1,18 @@
+{
+  "name": "monipix-watermark-rm",
+  "displayName": "Monipix: Watermark Remover",
+  "version": "1.0.0",
+  "description": "Clean camera date stamps, timestamps, draft marks, and corner overlays from photos you own or have permission to edit with Monipix: Watermark Remover.",
+  "author": {
+    "name": "Monipix",
+    "url": "https://monipix.com"
+  },
+  "homepage": "https://monipix.com/tools/object-remover",
+  "repository": "https://github.com/monipix/ai-watermark-remover-skill",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Remove the orange camera date stamp in the bottom-right corner of my own vacation photo (quote credits first)",
+    "Clean the 'DRAFT' review overlay from my own product proof photo while keeping high detail",
+    "Open Monipix: Watermark Remover Studio to see supported cleanup modes and my credits"
+  ]
+}

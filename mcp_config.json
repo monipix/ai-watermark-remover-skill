@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "api": {
+      "serverUrl": "https://watermark-remover.plugins.monipix.com/mcp"
+    }
+  }
+}
