@@ -1,0 +1,12 @@
+{
+  "name": "monipix-watermark-remover",
+  "version": "1.0.0",
+  "description": "Clean camera date stamps, timestamps, draft marks, and corner overlays from photos you own or have permission to edit with Monipix: Watermark Remover.",
+  "contextFileName": "rules/GEMINI.md",
+  "mcpServers": {
+    "api": {
+      "httpUrl": "https://watermark-remover.plugins.monipix.com/mcp",
+      "authProviderType": "dynamic_discovery"
+    }
+  }
+}
